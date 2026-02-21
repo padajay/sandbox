@@ -1,0 +1,17 @@
+typedef enum {
+   UVMA_CLKNRST_SEQ_ITEM_ACTION_START_CLK   ,
+   UVMA_CLKNRST_SEQ_ITEM_ACTION_STOP_CLK    ,
+   UVMA_CLKNRST_SEQ_ITEM_ACTION_ASSERT_RESET,
+   UVMA_CLKNRST_SEQ_ITEM_ACTION_RESTART_CLK
+} uvma_clknrst_seq_item_action_enum;
+
+typedef enum {
+   UVMA_CLKNRST_SEQ_ITEM_INIT_VAL_0,
+   UVMA_CLKNRST_SEQ_ITEM_INIT_VAL_1,
+   UVMA_CLKNRST_SEQ_ITEM_INIT_VAL_X
+} uvma_clknrst_seq_item_init_val_enum;
+
+typedef enum {
+    UVMA_CLKNRST_MON_ITEM_EVENT_TYPE_RESET_ASSERTED,
+    UVMA_CLKNRST_MON_ITEM_EVENT_TYPE_RESET_DEASSERTED
+} uvma_clknrst_mon_item_event_type_enum;
